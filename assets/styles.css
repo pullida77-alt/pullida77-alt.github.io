@@ -1981,6 +1981,132 @@ body.lightbox-open {
   font-weight: 600;
 }
 
+/* 한눈에 보는 진행 방식 */
+.flow-glance {
+  margin-top: 18px;
+  padding: 28px 30px;
+  background: #fff;
+  border: 1px solid #cfddf4;
+  border-radius: 22px;
+}
+
+.bg-white .flow-glance {
+  background: var(--tint);
+}
+
+.flow-glance-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.flow-glance-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.flow-glance-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+  word-break: keep-all;
+}
+
+.flow-glance-title strong {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.flow-glance-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flow-glance-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px 20px;
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.bg-white .flow-glance-list li {
+  background: #fff;
+}
+
+.flow-glance-label {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 74px;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.flow-glance-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.flow-glance-body strong {
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+  word-break: keep-all;
+}
+
+.flow-glance-body strong em {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #e3ecfa;
+  color: var(--blue);
+  font-size: 12.5px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.5;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+
+.flow-glance-body span {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--muted);
+  word-break: keep-all;
+}
+
 .block-title {
   font-size: clamp(1.45rem, 2.6vw, 1.85rem);
   font-weight: 700;
@@ -2680,6 +2806,14 @@ html.js [data-reveal][data-delay="3"] {
     padding: 24px 22px;
   }
 
+  .flow-glance {
+    padding: 22px 20px;
+  }
+
+  .flow-glance-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .week-head {
     flex-direction: row;
     align-items: center;
@@ -2775,6 +2909,12 @@ html.js [data-reveal][data-delay="3"] {
   .info-grid,
   .care-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .flow-glance-list li {
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px;
   }
 
   .review-gallery.is-expanded .review-stack {
