@@ -233,7 +233,7 @@ button {
   margin-top: 16px;
   max-width: 680px;
   font-size: 17px;
-  line-height: 1.8;
+  line-height: 1.85;
   color: var(--muted);
 }
 
@@ -247,10 +247,14 @@ button {
 }
 
 .prose p {
-  margin: 0 0 1.1em;
+  margin: 0;
   font-size: 1.04rem;
   line-height: 1.85;
   color: var(--text);
+}
+
+.prose p + p {
+  margin-top: 1.3em;
 }
 
 .prose p:last-child {
@@ -278,6 +282,10 @@ button {
 .prose-lg p {
   font-size: 1.1rem;
   line-height: 1.9;
+}
+
+.prose-lg p + p {
+  margin-top: 1.35em;
 }
 
 .why-copy {
@@ -832,7 +840,7 @@ button {
 .project-desc {
   margin-top: 14px;
   font-size: 16px;
-  line-height: 1.8;
+  line-height: 1.85;
   color: #52607c;
 }
 
@@ -936,7 +944,7 @@ button {
 .column-desc {
   margin-top: 12px;
   font-size: 15px;
-  line-height: 1.75;
+  line-height: 1.8;
   color: var(--muted);
 }
 
@@ -1756,7 +1764,7 @@ body.lightbox-open {
 
 .keyword-card p {
   font-size: 15px;
-  line-height: 1.8;
+  line-height: 1.85;
   color: #4e5b77;
 }
 
@@ -1860,7 +1868,7 @@ body.lightbox-open {
 .goal-card p {
   margin-top: 14px;
   font-size: 16px;
-  line-height: 1.8;
+  line-height: 1.85;
   color: #52607c;
 }
 
@@ -1931,7 +1939,7 @@ body.lightbox-open {
   margin-top: 10px;
   max-width: 680px;
   font-size: 16px;
-  line-height: 1.8;
+  line-height: 1.85;
   color: var(--muted);
 }
 
@@ -2014,8 +2022,12 @@ body.lightbox-open {
   margin-top: 10px;
   max-width: 680px;
   font-size: 15.5px;
-  line-height: 1.8;
+  line-height: 1.85;
   color: #52607c;
+}
+
+.week-body p + p {
+  margin-top: 12px;
 }
 
 .week-body p strong {
@@ -2079,7 +2091,7 @@ body.lightbox-open {
   margin-top: 8px;
   max-width: 760px;
   font-size: 15px;
-  line-height: 1.8;
+  line-height: 1.85;
   color: #44526f;
 }
 
@@ -2143,8 +2155,12 @@ body.lightbox-open {
 .care-card p {
   margin-top: 10px;
   font-size: 15px;
-  line-height: 1.8;
+  line-height: 1.85;
   color: #52607c;
+}
+
+.care-card p + p {
+  margin-top: 10px;
 }
 
 /* For whom */
@@ -2196,7 +2212,7 @@ body.lightbox-open {
   position: relative;
   padding-left: 30px;
   font-size: 15.5px;
-  line-height: 1.78;
+  line-height: 1.85;
   color: #3f4c68;
 }
 
@@ -2321,6 +2337,10 @@ body.lightbox-open {
   color: #4a5672;
 }
 
+.faq-a p + p {
+  margin-top: 1em;
+}
+
 /* CTA banner */
 .section-cta {
   padding-top: 88px;
@@ -2379,10 +2399,14 @@ body.lightbox-open {
 }
 
 .cta-prose p {
-  margin: 0 0 1.1em;
+  margin: 0;
   font-size: 1.05rem;
   line-height: 1.9;
   color: #d4def3;
+}
+
+.cta-prose p + p {
+  margin-top: 1.3em;
 }
 
 .cta-prose p:last-child {
@@ -2405,7 +2429,7 @@ body.lightbox-open {
   max-width: 560px;
   margin: 22px auto 0;
   font-size: 13.5px;
-  line-height: 1.7;
+  line-height: 1.8;
   color: #9fb0d2;
 }
 
@@ -2420,7 +2444,7 @@ body.lightbox-open {
   background: rgba(255, 255, 255, 0.1);
   color: #fff;
   font-size: 14.5px;
-  line-height: 1.75;
+  line-height: 1.8;
   text-wrap: balance;
 }
 
