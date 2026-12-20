@@ -605,7 +605,7 @@ button {
 .hero-title {
   margin-top: 26px;
   max-width: 980px;
-  font-size: clamp(1.85rem, 4.6vw, 3.35rem);
+  font-size: clamp(1.3rem, 6.4vw, 3.35rem);
   line-height: 1.32;
   letter-spacing: -0.04em;
   font-weight: 700;
@@ -616,6 +616,10 @@ button {
 
 .hero-title .accent {
   color: #b9cdf7;
+}
+
+.hero-nowrap {
+   white-space: nowrap;
 }
 
 .hero-lead {
