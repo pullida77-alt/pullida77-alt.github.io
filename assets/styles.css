@@ -1103,6 +1103,16 @@ button {
   transform: scale(1.02);
 }
 
+/* Single representative review: show the full image without cropping. */
+.review-gallery:not(.is-expanded) .review-frame.has-photo {
+  aspect-ratio: auto;
+}
+
+.review-gallery:not(.is-expanded) .review-frame.has-photo img {
+  height: auto;
+  object-fit: contain;
+}
+
 .review-caption {
   padding: 0 4px;
   font-size: 14.5px;
