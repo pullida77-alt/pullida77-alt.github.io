@@ -604,9 +604,9 @@ button {
 
 .hero-title {
   margin-top: 26px;
-  max-width: 920px;
-  font-size: clamp(2.05rem, 5vw, 3.65rem);
-  line-height: 1.28;
+  max-width: 980px;
+  font-size: clamp(1.85rem, 4.6vw, 3.35rem);
+  line-height: 1.32;
   letter-spacing: -0.04em;
   font-weight: 700;
   color: #fff;
@@ -2947,7 +2947,7 @@ html.js [data-reveal][data-delay="3"] {
   }
 
   .hero-break {
-    display: none;
+    display: block;
   }
 
   .value-grid {
