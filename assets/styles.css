@@ -971,13 +971,48 @@ button {
 /* ---------- Reviews ---------- */
 .review-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 560px);
+  justify-content: center;
   gap: 22px;
+}
+
+.review-gallery.is-expanded .review-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  justify-content: stretch;
 }
 
 .review-stack {
   display: grid;
-  gap: 20px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 22px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.review-gallery.is-expanded .review-stack {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: none;
+  gap: 16px;
+}
+
+.review-gallery.is-expanded .review-stack .review-placeholder {
+  padding: 14px 14px 18px;
+  gap: 12px;
+  border-radius: 18px;
+}
+
+.review-gallery.is-expanded .review-stack .review-caption {
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.review-block-title {
+  margin: 0 0 18px;
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  color: var(--navy);
 }
 
 .review-placeholder {
@@ -2550,9 +2585,14 @@ html.js [data-reveal][data-delay="3"] {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .column-grid,
-  .review-grid {
+  .column-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .review-grid,
+  .review-gallery.is-expanded .review-grid {
+    grid-template-columns: minmax(0, 560px);
+    justify-content: center;
   }
 
   .column-card {
@@ -2715,6 +2755,10 @@ html.js [data-reveal][data-delay="3"] {
   .keyword-grid,
   .info-grid,
   .care-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .review-gallery.is-expanded .review-stack {
     grid-template-columns: minmax(0, 1fr);
   }
 

@@ -91,6 +91,7 @@
         item.hidden = expanded;
         if (!expanded) item.classList.add("is-visible");
       });
+      if (gallery) gallery.classList.toggle("is-expanded", !expanded);
       btn.setAttribute("aria-expanded", expanded ? "false" : "true");
       var label = btn.querySelector("[data-review-more-label]");
       if (label) label.textContent = expanded ? "후기 더 보기" : "후기 접기";
