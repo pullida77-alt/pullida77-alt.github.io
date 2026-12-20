@@ -1007,12 +1007,21 @@ button {
 }
 
 .review-block-title {
-  margin: 0 0 18px;
+  margin: 0 0 8px;
   font-size: 1.12rem;
   font-weight: 700;
   line-height: 1.5;
   letter-spacing: -0.02em;
   color: var(--navy);
+}
+
+.review-block-desc {
+  margin: 0 0 18px;
+  max-width: 520px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--muted);
+  text-wrap: pretty;
 }
 
 .review-placeholder {
