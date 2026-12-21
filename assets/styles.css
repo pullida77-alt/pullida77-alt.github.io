@@ -135,6 +135,21 @@ button {
   white-space: nowrap;
 }
 
+/* Responsive line breaks (desktop by default, mobile on narrow screens) */
+.br-mobile {
+  display: none;
+}
+
+@media (max-width: 524px) {
+  .br-mobile {
+    display: inline;
+  }
+
+  .br-desktop {
+    display: none;
+  }
+}
+
 .skip-link {
   position: absolute;
   left: 16px;
