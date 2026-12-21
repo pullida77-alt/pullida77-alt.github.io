@@ -1800,7 +1800,8 @@ body.lightbox-open {
   letter-spacing: -0.02em;
 }
 
-.apply-list dd .apply-tbd {
+.apply-list dd .apply-tbd,
+.info-value .apply-tbd {
   color: var(--muted);
   font-weight: 500;
 }
